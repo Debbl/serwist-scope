@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "concurrently -p none 'serwist build --watch' 'next dev --experimental-https'",
     "dev:once": "cross-env NODE_ENV=development serwist build && next dev",
-    "build": "next build && serwist build",
+    "build": "next build",
     "start": "next start --experimental-https",
     "lint": "eslint"
   },
